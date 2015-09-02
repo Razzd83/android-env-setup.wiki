@@ -1,19 +1,20 @@
-HTC Desire510 EU 64bit version numbers (unmodified factory)
-===========================================================
-Android			v4.4.3
-HTC Sense 		v6.0
-Softwarenummer 		1.51.401.2
-HTC SDK API-niveau 	6.25
-Kernel-versie           3.10.28-g930be6d
-		        and@AABM #1
-		        SMP PREEMPT
-Smalbandversie  01.02.012_U10251_39.08.40922_F
-Build nummer     1.51.401.2.CL407309 release-keys
-CW 		      A11 VF/263881
+## HTC Desire510 EU 64bit version numbers (unmodified factory)
 
-Build versioning explained
-==========================
-(source)  http://source.android.com/source/build-numbers.html
+    Android		v4.4.3
+    HTC Sense 		v6.0
+    Softwarenummer 	1.51.401.2
+    HTC SDK API-niveau 	6.25
+    Kernel-versie       3.10.28-g930be6d
+    		        and@AABM #1
+    		        SMP PREEMPT
+    Smalbandversie  01.02.012_U10251_39.08.40922_F
+    Build nummer    1.51.401.2.CL407309 release-keys
+    CW 		    A11 VF/263881`
+
+## Build versioning explained
+
+`http://source.android.com/source/build-numbers.html`
+
 Starting with Cupcake, individual builds are identified with a short build code, e.g. FRF85B.
 
 The first letter is the code name of the release family, e.g. F is Froyo.
