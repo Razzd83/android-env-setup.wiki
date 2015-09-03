@@ -27,3 +27,9 @@ Finally, the last letter identifies individual versions related to the same date
 
 The date code is not guaranteed to be the exact date at which a build was made, and it is common that minor variations added to an existing build re-use the same date code as that existing build.
 
+## Android sources dev environment download and installation using Gentoo.
+
+
+### ## Cross compiler sources used to build for arm chips
+https://android.googlesource.com/platform/prebuilts/gcc/linux-x86/arm/arm-eabi-4.7 -b android-4.4.3_r1
+
