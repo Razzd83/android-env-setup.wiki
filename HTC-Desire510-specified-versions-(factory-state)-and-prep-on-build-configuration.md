@@ -1,6 +1,7 @@
 ## HTC Desire510 EU 64bit version numbers (unmodified factory)
 
-    Android             v4.4.3
+    Android             v4.4.3    (API lvl 19)
+    Bootloader          3.19.0.0000
     HTC Sense           v6.0
     Softwarenummer      1.51.401.2
     HTC SDK API-niveau  6.25
@@ -9,7 +10,12 @@
                      SMP PREEMPT
     Smalbandversie   01.02.012_U10251_39.08.40922_F
     Build nummer     1.51.401.2.CL407309 release-keys
-    CW               A11 VF/263881`
+    CW               KTU84L release-keys
+    CW               A11 VF/263881
+    Board            msm8916
+    Hardware         qcom
+    Java VM          Dalvik 1.6.0
+    Kernel Arch      armv7l
 
 ## Build versioning explained
 
