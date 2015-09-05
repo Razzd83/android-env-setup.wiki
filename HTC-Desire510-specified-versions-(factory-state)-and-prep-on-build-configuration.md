@@ -19,6 +19,7 @@
     CPU              Qualcomm Snapdragon 400/410 1,19GHz
     Cores            4
     Architecture     4x ARM Cortex-A53 @ 1.19GHz
+                     Qualcomm Krait  ARMv7-A
     Revision         r0p0
     GPU Vendor       Qualcomm
     GPU renderer     Andreno 306 @ 400MHz
