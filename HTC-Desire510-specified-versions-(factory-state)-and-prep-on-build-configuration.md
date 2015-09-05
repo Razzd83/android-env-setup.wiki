@@ -16,6 +16,12 @@
     Hardware         qcom
     Java VM          Dalvik 1.6.0
     Kernel Arch      armv7l
+    CPU              Qualcomm Snapdragon 400/410 1,19GHz
+    Cores            4
+    Architecture     4x ARM Cortex-A53 @ 1.19GHz
+    Revision         r0p0
+    GPU Vendor       Qualcomm
+    GPU renderer     Andreno 306 @ 400MHz
 
 ## Build versioning explained
 
